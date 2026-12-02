@@ -1,0 +1,5 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body { background: #f3f6fc; color: #0f1b3d; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
